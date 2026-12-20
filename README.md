@@ -155,7 +155,7 @@ Then open the local URL printed in your terminal (typically `http://localhost:51
   ```bash
   npm run preview
   ```
-
+https://astonishing-malabi-e4f38d.netlify.app
 ---
 
 ## 🔮 Future Improvements
