@@ -1,0 +1,67 @@
+:root {
+  /* Fonts */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Core Surfaces & Navy Ink */
+  --bg-canvas: #F5F7FB;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F8FAFC;
+  --bg-muted: #EFF3F9;
+  --bg-navy: #0B1528;
+  --bg-navy-elevated: #13203A;
+  --bg-navy-soft: #1B2B4B;
+
+  /* Borders */
+  --border-hairline: #E5E9F2;
+  --border-strong: #D0D7E5;
+  --border-focus: #6366F1;
+
+  /* Typography Ink */
+  --text-primary: #0B1528;
+  --text-secondary: #334155;
+  --text-muted: #64748B;
+  --text-faint: #94A3B8;
+  --text-on-navy: #F8FAFC;
+
+  /* Brand & Accents (Indigo / Violet / Fintech Blue) */
+  --accent-indigo: #4F46E5;
+  --accent-indigo-hover: #4338CA;
+  --accent-violet: #6366F1;
+  --accent-blue: #2563EB;
+  --accent-tint: #EEF2FF;
+  --accent-tint-strong: #E0E7FF;
+
+  /* Semantic Palette */
+  --positive: #059669;
+  --positive-bright: #10B981;
+  --positive-tint: #ECFDF5;
+  --warning: #D97706;
+  --warning-tint: #FFFBEB;
+  --danger: #DC2626;
+  --danger-tint: #FEF2F2;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(11, 21, 40, 0.04);
+  --shadow-card: 0 1px 2px rgba(11, 21, 40, 0.04), 0 8px 24px -8px rgba(15, 23, 42, 0.06);
+  --shadow-card-hover: 0 4px 12px rgba(11, 21, 40, 0.06), 0 16px 32px -10px rgba(79, 70, 229, 0.12);
+  --shadow-popover: 0 10px 30px -5px rgba(11, 21, 40, 0.14), 0 4px 10px -2px rgba(11, 21, 40, 0.06);
+  --shadow-modal: 0 24px 60px -12px rgba(11, 21, 40, 0.25);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 9999px;
+
+  /* Layout */
+  --sidebar-width: 264px;
+  --topbar-height: 72px;
+
+  /* Transitions */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 150ms var(--ease-smooth);
+  --transition-base: 220ms var(--ease-smooth);
+}

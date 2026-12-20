@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="finoraGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1528" />
+      <stop offset="55%" stop-color="#312E81" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="11" fill="url(#finoraGrad)" />
+  <path d="M12 25.5L18.2 19.3L22.5 23.2L29 14.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="29" cy="14.5" r="2.4" fill="#A5B4FC" />
+  <path d="M12 14.5H19" stroke="#818CF8" stroke-width="2.4" stroke-linecap="round" />
+</svg>
